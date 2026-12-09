@@ -3,6 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2f7d4f">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-512.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="科目A過去問">
 <title>科目A 過去問題集＋単語一問一答</title>
 <meta name="claude:search" content="基本情報技術者試験 科目Aの過去問題7回分を解ける問題集と、IT用語の単語一問一答。回や分野を選んで出題し、即時採点や一括採点、ブックマーク、正答率などの学習記録を表示する。緑を基調にしたカード型の学習アプリ。">
 <style>
@@ -742,5 +749,6 @@ wLoad();
 loadProgress();renderSetup();
 try{if(localStorage.getItem("fe_kamokuA_app")==="word")setApp("word")}catch(e){}
 </script>
+<script>if("serviceWorker" in navigator){addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{})})}</script>
 </body>
 </html>
